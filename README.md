@@ -4,7 +4,7 @@ This repository contains the source code for my personal portfolio website.
 The portfolio showcases my professional background, skills, projects, and ways to connect with me.
 
 **Live Portfolio:**  
-https://revansiddappa-c.vercel.app/
+http://revansiddappa.vercel.app/
 
 ---
 
